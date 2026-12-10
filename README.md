@@ -124,10 +124,4 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Le jeton d'accès est propre à votre groupe : ne le partagez pas et ne l'écrivez dans aucun fichier.
 - Toutes les équipes partent du même code : comparez vos cartes sur le portail de votre classe.
 
-## Pour aller plus loin
-
-- Provoquer un conflit entre deux branches et le résoudre proprement.
-- Marquer la version finale avec une étiquette `v1.0`.
-- Annuler un commit déjà poussé sans réécrire l'historique.
-- Empêcher toute modification directe de `main` : tout doit passer par une relecture.
-- Ajouter une cinquième statistique aux cartes.
+aurelien
